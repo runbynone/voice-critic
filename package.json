@@ -1,0 +1,28 @@
+{
+  "name": "@runbynone/voice-critic",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI linter that bans 44 Russian + 20 English AI-slop phrases, corporate buzzwords, and LLM clichés before publishing.",
+  "type": "module",
+  "main": "./voice-critic.mjs",
+  "bin": {
+    "voice-critic": "./voice-critic.mjs"
+  },
+  "scripts": {
+    "test": "node --test voice-critic.test.mjs",
+    "check:readme": "node voice-critic.mjs --file README.md --strict"
+  },
+  "keywords": [
+    "ai-slop",
+    "linter",
+    "content",
+    "claude-code",
+    "llm",
+    "russian",
+    "runbynone"
+  ],
+  "author": "runbynone",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
